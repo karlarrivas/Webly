@@ -1,0 +1,14 @@
+.card {
+  height: 500px; /* o lo que necesites */
+  overflow: hidden;
+  border-radius: 12px;
+ 
+}
+
+.card video {
+  height: 100%;
+  width: 100%;
+  object-fit: cover; 
+  border-radius: 12px;
+  display: block;
+}
